@@ -1,0 +1,13 @@
+FROM ./jiangnan_v2_14b_calibrated_L052_Q4_K_M.gguf
+
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
+PARAMETER temperature 0.65
+PARAMETER top_p 0.88
+PARAMETER repeat_penalty 1.08
+PARAMETER num_ctx 4096

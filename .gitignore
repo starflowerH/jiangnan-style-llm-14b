@@ -1,0 +1,28 @@
+# 模型权重与量化文件
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+*.tar.gz
+
+# 语料数据、商业蓝图与生成内容（严格不入库）
+dataset/
+corpus/
+outputs/
+generated_outputs/
+essays/
+novel/
+local_runtime/
+*.jsonl
+*.txt
+*_outputs*
+
+# 密钥与环境配置
+.env
+access_token
+kaggle.json
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
